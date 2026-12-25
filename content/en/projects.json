@@ -1,0 +1,86 @@
+[
+  {
+    "id": "archive",
+    "category": "case",
+    "categoryLabel": "Design case",
+    "status": "Example",
+    "name": "Writing archive",
+    "tagline": "Give first-time readers a place to start.",
+    "desc": "Featured posts share the page with a chronological archive. Switch between recent posts and the earliest entries.",
+    "stack": [
+      "Design case"
+    ],
+    "url": "/blog",
+    "cta": "Explore the archive"
+  },
+  {
+    "id": "author",
+    "category": "case",
+    "categoryLabel": "Design case",
+    "status": "Example",
+    "name": "About the author",
+    "tagline": "Meet the person behind the writing.",
+    "desc": "A short letter, skills, work history, and a way to get in touch all fit on one page.",
+    "stack": [
+      "Design case"
+    ],
+    "url": "/about",
+    "cta": "Open the profile"
+  },
+  {
+    "id": "library",
+    "category": "product",
+    "categoryLabel": "Indie product",
+    "status": "Example",
+    "name": "Reading list",
+    "tagline": "Turn saved links into a library you can revisit.",
+    "desc": "Each bookmark pairs a link with a short note about why it matters and who might enjoy it.",
+    "stack": [
+      "Indie product"
+    ],
+    "url": "/curated",
+    "cta": "Open bookmarks"
+  },
+  {
+    "id": "notes",
+    "category": "product",
+    "categoryLabel": "Indie product",
+    "status": "Example",
+    "name": "Model notebook",
+    "tagline": "Keep track of how to choose a tool for a task.",
+    "desc": "Cards collect use cases, trial prompts and the details to check in each result.",
+    "stack": [
+      "Indie product"
+    ],
+    "url": "/models",
+    "cta": "Browse notes"
+  },
+  {
+    "id": "shelf",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Example",
+    "name": "Record shelf",
+    "tagline": "Browse a topic as if you were picking a record.",
+    "desc": "Hover over a sleeve or swipe on a phone. Open a sleeve to jump to its collection.",
+    "stack": [
+      "Experiment"
+    ],
+    "url": "/#docs",
+    "cta": "Browse the shelf"
+  },
+  {
+    "id": "process",
+    "category": "experiment",
+    "categoryLabel": "Experiment",
+    "status": "Example",
+    "name": "Interactive diagrams",
+    "tagline": "Make a creative process tangible.",
+    "desc": "Four line drawings respond to pointer and keyboard input. Move the lens or unfold a diagram layer by layer.",
+    "stack": [
+      "Experiment"
+    ],
+    "url": "/#thinking",
+    "cta": "Try the diagrams"
+  }
+]

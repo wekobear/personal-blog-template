@@ -1,0 +1,50 @@
+[
+  {
+    "num": "01",
+    "title": "Writing and organization",
+    "models": [
+      {
+        "name": "Long-form editing",
+        "badge": "Long context",
+        "summary": "Ask for three main points from a public essay, in order, with a source passage for each.",
+        "tags": [
+          "Writing and organization"
+        ],
+        "verdict": "Check each point against the text."
+      },
+      {
+        "name": "Bilingual editing",
+        "badge": "Translation",
+        "summary": "Compare two translations for missing figures, dates and proper nouns.",
+        "tags": [
+          "Writing and organization"
+        ],
+        "verdict": "Keep the version that preserves the facts and the voice."
+      }
+    ]
+  },
+  {
+    "num": "02",
+    "title": "Code and design",
+    "models": [
+      {
+        "name": "Interface review",
+        "badge": "Vision",
+        "summary": "Compare screenshots of the same page and look for clipped titles or buttons on mobile.",
+        "tags": [
+          "Code and design"
+        ],
+        "verdict": "Check the tap targets on a real phone."
+      },
+      {
+        "name": "Code assistant",
+        "badge": "Code",
+        "summary": "Ask for examples for a date sorter with ties, an empty list and a year boundary.",
+        "tags": [
+          "Code and design"
+        ],
+        "verdict": "Review the expected order before running the examples."
+      }
+    ]
+  }
+]

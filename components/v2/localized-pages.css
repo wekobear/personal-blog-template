@@ -1,0 +1,19 @@
+/* Keep translated headlines and their actions readable on narrow cards. */
+.v2-subpage:lang(en) .v2-blog-featured__card h2 {
+  -webkit-line-clamp: unset;
+  text-wrap: pretty;
+}
+
+.v2-subpage:lang(en) .v2-blog-featured__foot,
+.v2-subpage:lang(en) .v2-surface-card__meta {
+  flex-wrap: wrap;
+}
+
+.v2-subpage:lang(en) .v2-chapter__count {
+  white-space: nowrap;
+}
+
+.reader-layout:lang(en) .reader-toc-list a {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}

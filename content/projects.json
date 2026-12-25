@@ -1,0 +1,86 @@
+[
+  {
+    "id": "archive",
+    "category": "case",
+    "categoryLabel": "设计案例",
+    "status": "示例",
+    "name": "文章索引",
+    "tagline": "让第一次来的读者找到一篇想读的文章。",
+    "desc": "把精选文章和按时间排列的归档放在同一页，支持按最新或最早排序。",
+    "stack": [
+      "设计案例"
+    ],
+    "url": "/blog",
+    "cta": "查看归档"
+  },
+  {
+    "id": "author",
+    "category": "case",
+    "categoryLabel": "设计案例",
+    "status": "示例",
+    "name": "一页自我介绍",
+    "tagline": "让读者认识文字背后的人。",
+    "desc": "把个人来信、擅长的事、经历和联系方式排在一条阅读路径上。",
+    "stack": [
+      "设计案例"
+    ],
+    "url": "/about",
+    "cta": "打开介绍页"
+  },
+  {
+    "id": "library",
+    "category": "product",
+    "categoryLabel": "独立产品",
+    "status": "示例",
+    "name": "私人书签架",
+    "tagline": "把收藏夹变成可以反复翻阅的阅读清单。",
+    "desc": "为每条收藏补充推荐理由、阅读对象与原文链接，按主题归类。",
+    "stack": [
+      "独立产品"
+    ],
+    "url": "/curated",
+    "cta": "打开书签架"
+  },
+  {
+    "id": "notes",
+    "category": "product",
+    "categoryLabel": "独立产品",
+    "status": "示例",
+    "name": "模型笔记本",
+    "tagline": "为下一次选工具保留判断依据。",
+    "desc": "用小卡片记录使用场景、样例任务和需要关注的结果。",
+    "stack": [
+      "独立产品"
+    ],
+    "url": "/models",
+    "cta": "查看笔记"
+  },
+  {
+    "id": "shelf",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "示例",
+    "name": "唱片导航",
+    "tagline": "用翻找黑胶唱片的方式挑选阅读主题。",
+    "desc": "试着将鼠标移到唱片上，或在手机上左右滑动。点开封套即可进入相应栏目。",
+    "stack": [
+      "交互实验"
+    ],
+    "url": "/#docs",
+    "cta": "翻看唱片"
+  },
+  {
+    "id": "process",
+    "category": "experiment",
+    "categoryLabel": "交互实验",
+    "status": "示例",
+    "name": "交互图解",
+    "tagline": "让访客亲手探索创作过程。",
+    "desc": "四幅线稿会随指针和键盘操作变化。移动放大镜，或逐层查看界面。",
+    "stack": [
+      "交互实验"
+    ],
+    "url": "/#thinking",
+    "cta": "试试图解"
+  }
+]
